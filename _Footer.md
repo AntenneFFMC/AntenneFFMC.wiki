@@ -1,3 +1,3 @@
-Des questions non résolues ? 🙂
+Des questions non résolues ?
 ---
 Antoine Cabrol - contact@antoinecabrol.com
