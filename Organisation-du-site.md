@@ -3,13 +3,13 @@ Une rubrique peut contenir autant de sous-rubriques que nécessaires, qui elles-
 
 ## Les rubriques
 Il y a 4 rubriques basiques
-1. "Nos actions",
-1. "La FFMC Savoie",
-1. "Le Mouvement",
-1. "L'agenda".
+1. "NOS ACTIONS",
+1. "LA FFMC SAVOIE",
+1. "LE MOUVEMENT",
+1. "L'AGENDA".
 
 ##Les sous-rubriques
 Par exemple:
-* "Nos Actions/Journées ERJ/Formation",
-* "Nos actions/Infrastructures routières",
-* "Nos actions/Manifs".
+* "NOS ACTIONS/Journées ERJ/Formation",
+* "NOS ACTIONS/Infrastructures routières",
+* "NOS ACTIONS/Manifs".
