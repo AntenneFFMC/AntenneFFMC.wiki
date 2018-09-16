@@ -6,8 +6,7 @@ Il y a 4 rubriques basiques
 1. "NOS ACTIONS",
 1. "LA FFMC SAVOIE",
 1. "LE MOUVEMENT",
-1. "L'AGENDA"
-1. "PHOTO-VIDEO".
+1. "L'AGENDA".
 
 ##Les sous-rubriques
 Par exemple:
