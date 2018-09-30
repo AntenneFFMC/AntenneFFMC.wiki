@@ -1,3 +1,3 @@
-## 1. Organisation du site
+### 1. Organisation du site
 * Les rubriques
 * La navigation
