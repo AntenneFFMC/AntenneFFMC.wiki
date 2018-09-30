@@ -8,6 +8,7 @@
 * [Le pied de page](https://github.com/AntoineCabrol/antenneFFMC/wiki/Pied-de-page)
 
 ### 3. Les mises en pages
+* [L'entête du site](https://github.com/AntoineCabrol/antenneFFMC/wiki/Entête)
 * [La page d'accueil](https://github.com/AntoineCabrol/antenneFFMC/wiki/La-page-d'accueil)
 * [Dans les articles](https://github.com/AntoineCabrol/antenneFFMC/wiki/Articles)
 * [Dans les rubriques](https://github.com/AntoineCabrol/antenneFFMC/wiki/Rubriques#Structure-type)
