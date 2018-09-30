@@ -3,4 +3,4 @@
 * [Les pages](https://github.com/AntoineCabrol/antenneFFMC/wiki/Pages)
 
 ### 2. Navigation
-* [Le menu principal](https://github.com/AntoineCabrol/antenneFFMC/wiki/Menu principal)
+* [Le menu principal](https://github.com/AntoineCabrol/antenneFFMC/wiki/Menu-principal)
