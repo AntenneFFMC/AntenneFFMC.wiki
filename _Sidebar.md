@@ -12,3 +12,6 @@
 * [La page d'accueil](https://github.com/AntoineCabrol/antenneFFMC/wiki/La-page-d'accueil)
 * [Dans les articles](https://github.com/AntoineCabrol/antenneFFMC/wiki/Articles)
 * [Dans les rubriques](https://github.com/AntoineCabrol/antenneFFMC/wiki/Rubriques#Structure-type)
+
+### 4. L'interface admin
+* [Contenu des articles](https://github.com/AntoineCabrol/antenneFFMC/wiki/Admin-articles)
