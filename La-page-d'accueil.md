@@ -12,5 +12,5 @@
 * **La couverture MotoMag** : l'image de la couverture MotoMag est configurée par défaut. Elle est actualisée automatiquement.
 
 ## Le bas de page
-* Les coordonnées de votre antenne, le(s) rendez-vous mensuel(s) : Ils sont définis par le descriptif que vous trouvez dans `CONFIGURATION > Identité du site
+* Les coordonnées de votre antenne, le(s) rendez-vous mensuel(s) : Ils sont définis par le descriptif que vous trouvez dans `CONFIGURATION > Identité du site`
 * Le bandeau mouvement de pied de page : il est configuré par défaut.
