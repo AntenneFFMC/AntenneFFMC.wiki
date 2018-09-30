@@ -7,3 +7,6 @@ Il contient :
 * un onglet contact
 * un onglet de recherche
 
+### Les rubriques
+Se référer à la page dédiée ( [Les rubriques](https://github.com/AntoineCabrol/antenneFFMC/wiki/Rubriques) )
+
