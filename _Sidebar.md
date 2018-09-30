@@ -7,4 +7,7 @@
 * [Les widgets](https://github.com/AntoineCabrol/antenneFFMC/wiki/Widgets)
 * [Le pied de page](https://github.com/AntoineCabrol/antenneFFMC/wiki/Pied-de-page)
 
-### 3. Les contenus
+### 3. Les mises en pages
+* [Dans les articles](https://github.com/AntoineCabrol/antenneFFMC/wiki/Accueil)
+* [Dans les articles](https://github.com/AntoineCabrol/antenneFFMC/wiki/Articles)
+* [Dans les rubriques](https://github.com/AntoineCabrol/antenneFFMC/wiki/Rubriques#Structure-type)
