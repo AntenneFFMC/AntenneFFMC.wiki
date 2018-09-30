@@ -1,7 +1,7 @@
 ## La page contact
 ...
 
-## La page calendrier
+## La page agenda
 ...
 
 ## La page infrastructures
