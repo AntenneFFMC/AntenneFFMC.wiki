@@ -5,3 +5,4 @@ Il correspond au logo du site, que vous trouvez dans `CONFIGURATION > Identité 
 ![logo du site](https://bit.ly/2AW0a7x)
 
 ### 2) Les onglets du menu
+Les détails : [Le menu principal](https://github.com/AntoineCabrol/antenneFFMC/wiki/Menu-principal)
