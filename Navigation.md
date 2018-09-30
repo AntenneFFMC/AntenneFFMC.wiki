@@ -10,3 +10,12 @@ Il contient :
 ### Les rubriques
 Se référer à la page dédiée ( [Les rubriques](https://github.com/AntoineCabrol/antenneFFMC/wiki/Rubriques) )
 
+### L'onglet agenda
+Contient une version allégée de la page agenda. (plus de détail : [Les pages](https://github.com/AntoineCabrol/antenneFFMC/wiki/Pages) )
+
+### L'onglet contact
+Contient une version allégée de la page contact. (plus de détail : [Les pages](https://github.com/AntoineCabrol/antenneFFMC/wiki/Pages) )
+
+### L'onglet recherche
+Déploie la barre de recherche où des requêtes peuvent être effectuées.
+
