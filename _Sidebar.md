@@ -4,3 +4,4 @@
 
 ### 2. Navigation
 * [Le menu principal](https://github.com/AntoineCabrol/antenneFFMC/wiki/Menu-principal)
+* [Les widgets](https://github.com/AntoineCabrol/antenneFFMC/wiki/Widgets)
