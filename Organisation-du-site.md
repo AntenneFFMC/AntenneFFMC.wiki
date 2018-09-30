@@ -7,7 +7,7 @@ Une rubrique peut contenir autant de sous-rubriques que nécessaires, qui elles-
 1. "NOS ACTIONS",
 1. "LA FFMC SAVOIE",
 1. "LE MOUVEMENT",
-1. "Une 4ème rubrique facultative"
+1. _Une 4ème rubrique facultative_ (invisible tant qu'elle est vide)
 
 ### Les sous-rubriques
 Par exemple:
