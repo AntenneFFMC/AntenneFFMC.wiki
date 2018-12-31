@@ -17,3 +17,4 @@
 * [Contenu des articles](https://github.com/AntoineCabrol/antenneFFMC/wiki/Admin-articles)
 * [Plugins nécessaires](https://github.com/AntoineCabrol/antenneFFMC/wiki/Plugins)
 * [Identité du site](https://github.com/AntoineCabrol/antenneFFMC/wiki/Configuration-Identit%C3%A9-du-site)
+* [Sites référencés](https://github.com/AntoineCabrol/antenneFFMC/wiki/Sites-r%C3%A9f%C3%A9renc%C3%A9s)
