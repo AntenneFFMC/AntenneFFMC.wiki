@@ -15,3 +15,4 @@
 
 ### 4. L'interface admin
 * [Contenu des articles](https://github.com/AntoineCabrol/antenneFFMC/wiki/Admin-articles)
+* [Plugins nécessaires](https://github.com/AntoineCabrol/antenneFFMC/wiki/Plugins)
