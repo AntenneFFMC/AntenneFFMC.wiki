@@ -18,3 +18,6 @@
 * [Plugins nécessaires](https://github.com/AntoineCabrol/antenneFFMC/wiki/Plugins)
 * [Identité du site](https://github.com/AntoineCabrol/antenneFFMC/wiki/Configuration-Identit%C3%A9-du-site)
 * [Sites référencés](https://github.com/AntoineCabrol/antenneFFMC/wiki/Sites-r%C3%A9f%C3%A9renc%C3%A9s)
+
+### 5. Configurations pointues
+* [Passez à l'HTTPS](https://github.com/AntoineCabrol/antenneFFMC/wiki/Mettre-en-place-l'HTTPS)
