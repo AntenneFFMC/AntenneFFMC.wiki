@@ -5,4 +5,4 @@ Certains hébergeurs comme Ouvaton mettent ce certificat automatiquement en plac
 ## Mise en œuvre 
 Fichiers à mettre à jour : 
 - htaccess.txt
-- config/ma_config.php
+- config/mes_config.php
