@@ -12,7 +12,7 @@ Le but est d'uniformiser le workflow et rendre facile la relecture et la correct
 1. par [FO] tu commenceras ton nom de commit quand tes modifications concerneront l'Html, le CSS et le Javascript
 2. par [BO] elle commenceront si tu as fait du PHP
 3. la méthode [BEM](http://getbem.com/naming/) tu utiliseras pour ton CSS 
-4. sur la branche `develop` tu _mergeras_ ton _hotfix_ ou ta _release_, /!\ jamais sur la branche `master`
+4. sur la branche `develop` tu _mergeras_ ton _hotfix_ ou ta _release_ **jamais** sur la branche `master`
 
 ***
 
