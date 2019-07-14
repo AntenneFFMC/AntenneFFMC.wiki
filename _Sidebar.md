@@ -1,5 +1,5 @@
 ### Introduction
-* [Cher contributeur,](https://github.com/AntoineCabrol/antenneFFMC/wiki/Rubriques)
+* [Cher contributeur](https://github.com/AntoineCabrol/antenneFFMC/wiki/)
 
 ### 1. Organisation du site
 * [Les rubriques](https://github.com/AntoineCabrol/antenneFFMC/wiki/Rubriques)
