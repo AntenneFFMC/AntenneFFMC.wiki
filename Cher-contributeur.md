@@ -1,13 +1,9 @@
 **Tu es nouveau ? Bienvenue !**  
 **Tu es de retour ? Heureux de te retrouver !**
   
---  
-
 Pour rendre la vie plus simple pour tout le monde, ce projet suis quelques règles.  
 Aucun flicage ne sera fait, c'est du bon sens et du collectif. 😉  
 Le but est d'uniformiser le workflow et rendre facile la relecture et la correction du code d'autrui.  
-  
---  
 
 ***
 
@@ -19,8 +15,6 @@ Le but est d'uniformiser le workflow et rendre facile la relecture et la correct
 4. sur la branche `develop` tu _mergeras_ ton _hotfix_ ou ta _release_, /!\ jamais sur la branche `master`
 
 ***
-  
---  
 
 ✌️ à toi,  
 Antoine
