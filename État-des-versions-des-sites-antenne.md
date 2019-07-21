@@ -1,7 +1,7 @@
-Vers°|https|Antenne|Spip|Agenda|Mini Calendrier|Logo SVG|Plugin
---- |--|------------|------------|------------|------------|------------|------------
- V1 | 0|29,74,84 | 3.1.6 | 3.28.1 | 2.4.1 | ---- | ---
- V1 | 0|58 | 3.1.3 | 3.28.1 | 2.4.1 | ---- | ---
- V1 | 0|69 | 3.2.3 | 3.28.1 | 2.4.1 | ---- | Le Couteau Suisse 1.10.14
- V2 | 0|23,35 | 3.2.3 | 3.28.1 | 2.4.1 | 1.2.1 | (35)Enluminures typographiques 3.5.13
- V3 | 1|43,63,73*,77,89 | 3.2.3 | 3.29 | 2.4.1 | 1.2.1 |---
+maj|https|Antenne|Spip|Plugins de base|Plugin spécifiques
+--- |--|------------|------------|-------------------|-------------------
+ V1 | non |29, 74, 84 | v3.1.6 | Agenda v3.28.1<br>Mini Calendrier v2.4.1<br>Logo SVG | ---
+ V1 | non |58 | 3.1.3 | Agenda v3.28.1<br>Mini Calendrier v2.4.1<br>Logo SVG | ---
+ V1 | non |69 | 3.2.3 | Agenda v3.28.1<br>Mini Calendrier v2.4.1<br>Logo SVG | Le Couteau Suisse v1.10.14
+ V2 | non |23, 35 | 3.2.3 | Agenda v3.28.1<br>Mini Calendrier v2.4.1<br>Logo SVG v1.2.1 | (35)Enluminures typographiques v3.5.13
+ V3 | oui |43, 63, 73*, 77, 89 |  v3.2.3 | Agenda v3.29<br>Mini Calendrier v2.4.1<br>Logo SVG v1.2.1 | ---
