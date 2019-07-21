@@ -1,4 +1,4 @@
-maj|https|Antenne|Spip|Plugins de base|Plugin spécifiques
+maj|https|Antenne|Spip|Plugins nécessaires|Plugin spécifiques
 --- |--|------------|------------|-------------------|-------------------
  V1 | non |29, 74, 84 | v3.1.6 | Agenda v3.28.1<br>Mini Calendrier v2.4.1<br>Logo SVG | ---
  V1 | non |58 | 3.1.3 | Agenda v3.28.1<br>Mini Calendrier v2.4.1<br>Logo SVG | ---
