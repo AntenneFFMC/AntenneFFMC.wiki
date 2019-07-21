@@ -9,7 +9,7 @@ Une rubrique peut contenir autant de sous-rubriques que nécessaires, qui elles-
 1. _Une 4ème rubrique facultative_ (invisible tant qu'elle est vide)
 
 **Les rubriques cachées du menu** :
-* la rubrique n°5 qui s'affiche sous la forme d'un widget dans le contenu de la page d'accueil. (Plus de détails : [Les widgets](https://github.com/AntoineCabrol/antenneFFMC/wiki/Widgets#votre-widget-personnalis%C3%A9) )
+* la rubrique n°5 s'affiche sous la forme d'un widget dans le contenu de la page d'accueil. (Plus de détails : [Les widgets](https://github.com/AntoineCabrol/antenneFFMC/wiki/Widgets#votre-widget-personnalis%C3%A9) )
 * La rubrique _ARCHIVES_ est référencée dans le plan du site uniquement, et vous êtes libres d'y déplacer des rubriques qui n'ont plus lieu d'être. Par exemple, imaginons que vous aviez alimenté une sous-rubrique sur les feux de jours en 2005, vous pouvez la déplacer dans les archives afin qu'elle n'apparaissent plus dans le menu principal.
 
 ### Les sous-rubriques
