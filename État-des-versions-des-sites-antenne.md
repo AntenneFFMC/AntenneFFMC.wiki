@@ -1,4 +1,4 @@
-N°|https|Antenne|Spip|Agenda|Mini Calendrier|Logo SVG|Plugin
+Version|https|Antenne|Spip|Agenda|Mini Calendrier|Logo SVG|Plugin
 --- |--|------------|------------|------------|------------|------------|------------
  V1 | 0|29,74,84 | 3.1.6 | 3.28.1 | 2.4.1 | ---- | ---
  V1 | 0|58 | 3.1.3 | 3.28.1 | 2.4.1 | ---- | ---
