@@ -26,3 +26,5 @@
   * [Dans les rubriques](https://github.com/AntoineCabrol/antenneFFMC/wiki/Rubriques#Structure-type)
 
 2 - [Passez à l'HTTPS](https://github.com/AntoineCabrol/antenneFFMC/wiki/Mettre-en-place-l'HTTPS)
+
+3 - [Versions des sites (et plugins)](https://github.com/AntoineCabrol/antenneFFMC/wiki/%C3%89tat-des-versions-des-sites-antenne)
