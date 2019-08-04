@@ -27,4 +27,6 @@
 
 2 - [Passez à l'HTTPS](https://github.com/AntoineCabrol/antenneFFMC/wiki/Mettre-en-place-l'HTTPS)
 
-3 - [Versions des sites (et plugins)](https://github.com/AntoineCabrol/antenneFFMC/projects/8?fullscreen=true)
+3 - Versions des sites et plugins
+  * [État des versions des plugins de base & spécifiques]()
+  * [Kaban interactif des sites](https://github.com/AntoineCabrol/antenneFFMC/projects/8?fullscreen=true)
