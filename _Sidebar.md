@@ -16,7 +16,7 @@
   * [Plugins nécessaires](https://github.com/AntoineCabrol/antenneFFMC/wiki/Plugins)
   * [Identité du site](https://github.com/AntoineCabrol/antenneFFMC/wiki/Configuration-Identit%C3%A9-du-site)
   * [Sites référencés](https://github.com/AntoineCabrol/antenneFFMC/wiki/Sites-r%C3%A9f%C3%A9renc%C3%A9s)
-  * [Mots clefs utilisés]
+  * [Mots-clés utilisés](https://github.com/AntoineCabrol/antenneFFMC/wiki/Mots-clefs-utilis%C3%A9s)
 
 ## Développeur
 
