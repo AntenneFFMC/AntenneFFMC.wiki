@@ -1,11 +1,11 @@
-Pour la philosophie et l'intérêt de fonctionner en approche composants et utilitaires pour le CSS, mais aussi voir que ce n'est pas la seule méthode, les pour, les contres...etc... => [lis cet article intéressant](https://medium.com/@arieldi/bref-voici-comment-%C3%A9crire-du-css-maintenable-et-%C3%A9volutif-comment-nommer-ses-class-css-cbe4b3437b49)
+Pour la philosophie et l'intérêt de fonctionner en approche composants et utilitaires pour le CSS, mais aussi voir que ce n'est pas la seule méthode, les pour, les contres...etc... ➡️ [lis cet article intéressant](https://medium.com/@arieldi/bref-voici-comment-%C3%A9crire-du-css-maintenable-et-%C3%A9volutif-comment-nommer-ses-class-css-cbe4b3437b49)
 
 Voici les types de structures de class que nous utilisons :
 
 ## Les composants :
 `.ffmc-c-NomDuComposant-enfant-sousEnfant`, rangé dans **_squelettes/dev/sass/components_** avec comme nom **_NomDuComposant.scss**
 
-Ne pas hésiter à faire un sous-dossier pour regrouper plusieurs composants, par exemple **_/components/article_** pour y mettre les composants qui sont en lien avec les articles (**_ArticleCommentaires.scss**, **_ArticleHeader.scss**...)
+Ne pas hésiter à faire un sous-dossier pour regrouper plusieurs composants, par exemple **_/components/article_** pour y mettre les composants qui sont en lien avec les articles (pour l'espace commentaires, un module de partage...)
 
 ## Les utilitaires :
 `.ffmc-u-nomUtilitaire`, rangé dans **_squelettes/dev/sass/utils_** avec comme nom **_nomUtilitaire.scss**
