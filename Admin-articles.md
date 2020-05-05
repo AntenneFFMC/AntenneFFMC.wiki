@@ -1,1 +1,0 @@
-![Options administration contenu articles](https://github.com/AntoineCabrol/antenneFFMC/blob/master/ressources/wiki/admin_contenu-articles.png)
