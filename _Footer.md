@@ -1,3 +1,1 @@
-Des questions non résolues ?
----
-Antoine Cabrol - contact@antoinecabrol.dev
+Des questions non résolues ? Envoie un petit message à un autre contributeur !
