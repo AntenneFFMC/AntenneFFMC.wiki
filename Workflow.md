@@ -4,7 +4,7 @@ Pour travailler ensemble, on utilise une méthodo commune pour mieux anticiper e
 les principes de _[gitflow](https://medium.com/@vaedan/comment-et-pourquoi-utiliser-gitflow-2a7c20dbf7e0)_
 
 ### Étapes de soumission d'un bug ou d'une idée
-1. Crées une issue pour en parler en vérifiant au préalable qu'une autre issue n'existe pas sur ce sujet
+1. Crée une issue pour en parler en vérifiant au préalable qu'une autre issue n'existe pas sur ce sujet
 
 ---
 
@@ -12,7 +12,7 @@ les principes de _[gitflow](https://medium.com/@vaedan/comment-et-pourquoi-utili
 - C'est un bug rapide à corriger, une seule séance de travail suffit : on tag cette issue, c'est un **hotfix**
 
 - C'est une fonctionnalité ou un correctif qui demande plusieurs séances de travail, éventuellement de l'aide :  c'est une **feature**.  
-ℹ️ Si une issue peut-être découpée en plusieurs sous-tâches, on crée des issues différentes pour chacune
+ℹ️ Si une issue peut-être découpée en plusieurs sous-tâches, alors crée une issue différente pour chacune.
 
 ---
 
